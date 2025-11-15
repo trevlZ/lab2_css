@@ -3,9 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лабораторна робота №1 - Варіант 0</title>
+    <title>Лабораторна робота №2</title>
+
+    <link rel="icon" href="images/samurajskij-shlem-kabuto.webp" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        #main-header {
+            background-color: #1b1b1b;
+            color: white;
+            padding: 16px;
+            text-align: center;
+        }
+    </style>
 </head>
-<body>
-    
+<body id="top">
+    <header id="main-header">
+        <h1>Лабораторна робота №2: Каскадні таблиці стилів</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="lab-section">
+            <h2 style="color: #0056b3; border: 2px solid #0056b3; padding: 10px;">
+                Приклад inline-стилю
+            </h2>
+        </section>
+
+        <section class="lab-section">
+            <h2>Властивість float</h2>
+            <img src="images/232-286x300.jpg" alt="Альберт Ейнштейн" class="floated-image">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique eos fugit quo distinctio est aperiam perspiciatis
+                totam explicabo, vero, suscipit cum nesciunt corporis. Repellendus repudiandae neque nam quae ex voluptates.</p>
+            <div class="clear-fix"></div>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat quod at consectetur commodi alias est eum fugit
+                voluptate cupiditate voluptatem, veritatis architecto, ipsam tenetur quidem expedita nobis distinctio possimus
+                debitis.</p>
+            
+            <p style="height: 300px; background: #eee; padding: 10px; background-image: url(images/myatii-list.jpg);"></p>
+        </section>
+
+        <section class="lab-section">
+            <h2>Стильові властивості цього класу описані в зовнішньому файлі css</h2>
+            <p class="highlight">Repellendus repudiandae neque nam quae ex voluptates.</p>
+        </section>
+
+        <section class="lab-section">
+            <h2>Свята</h2>
+            
+            <div class="tabs-container">
+                <input type="radio" name="tabs" id="tab1" class="tab-radio">
+                <input type="radio" name="tabs" id="tab2" class="tab-radio" checked>
+                <input type="radio" name="tabs" id="tab3" class="tab-radio">
+                
+                <div class="tab-headers">
+                    <label for="tab1" class="tab-header">Новий Рік</label>
+                    <label for="tab2" class="tab-header">День Подяки</label>
+                    <label for="tab3" class="tab-header">Хелловін</label>
+                </div>
+                
+                <div class="tab-display">
+                    <div id="content1" class="tab-content">
+                        <h3>Традиція Ялинки</h3>
+                        <p>Прикрашання новорічної ялинки є символом вічного життя та надії. </p>
+                    </div>
+                    <div id="content2" class="tab-content">
+                        <h3>Історія Індички</h3>
+                        <p>Це національне свято, що відзначається у США та Канаді. Його мета — висловити вдячність за врожай. Традиційною стравою є запечена індичка.</p>
+                    </div>
+                    <div id="content3" class="tab-content">
+                        <h3>Гарбузовий Ліхтар</h3>
+                        <p>Ліхтарі з гарбузів вирізають, щоб відганяти злих духів.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <p style="height: 500px; background: #f0f0f0; padding: 10px; background-image: url(images/myatii-list.jpg);"></p>
+
+    </main>
+
+    <a href="#top" class="scroll-btn">&uarr; Вгору</a>
+
 </body>
 </html>
